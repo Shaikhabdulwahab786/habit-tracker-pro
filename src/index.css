@@ -1,0 +1,117 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system for Habit Tracker. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Modern neutral base colors */
+    --background: 0 0% 100%;  /* Pure white */
+    --foreground: 222 23% 11%;  /* Dark blue-gray */
+
+    --card: 0 0% 100%;  /* Pure white */
+    --card-foreground: 222 23% 11%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 23% 11%;
+
+    /* Modern blue primary palette */
+    --primary: 213 94% 68%;  /* Modern blue */
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 213 100% 78%;  /* Lighter blue */
+
+    --secondary: 214 32% 91%;  /* Light blue-gray */
+    --secondary-foreground: 222 23% 11%;
+
+    --success: 142 71% 45%;  /* Modern green */
+    --success-foreground: 0 0% 100%;
+    --success-light: 142 69% 58%;
+
+    --warning: 38 92% 50%;  /* Clean orange (no yellow) */
+    --warning-foreground: 0 0% 100%;
+
+    --muted: 214 32% 91%;  /* Light blue-gray */
+    --muted-foreground: 215 25% 27%;
+
+    --accent: 213 94% 68%;  /* Match primary */
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 214 32% 91%;
+    --input: 0 0% 100%;
+    --ring: 213 94% 68%;
+
+    --radius: 0.75rem;
+
+    /* Modern gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(213 94% 68%), hsl(213 100% 78%));
+    --gradient-success: linear-gradient(135deg, hsl(142 71% 45%), hsl(142 69% 58%));
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 100%), hsl(214 32% 97%));
+    --gradient-hero: linear-gradient(135deg, hsl(213 94% 68%), hsl(225 83% 75%), hsl(237 83% 82%));
+
+    /* Clean shadows */
+    --shadow-soft: 0 1px 3px 0 hsl(0 0% 0% / 0.1), 0 1px 2px -1px hsl(0 0% 0% / 0.1);
+    --shadow-strong: 0 10px 15px -3px hsl(0 0% 0% / 0.1), 0 4px 6px -4px hsl(0 0% 0% / 0.1);
+    --shadow-success: 0 4px 12px -2px hsl(142 71% 45% / 0.25);
+    --shadow-primary: 0 4px 12px -2px hsl(213 94% 68% / 0.25);
+
+    /* Animation */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+  }
+
+  .dark {
+    --background: 222 23% 11%;
+    --foreground: 0 0% 100%;
+
+    --card: 222 23% 11%;
+    --card-foreground: 0 0% 100%;
+
+    --popover: 222 23% 11%;
+    --popover-foreground: 0 0% 100%;
+
+    --primary: 213 94% 68%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 215 25% 27%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 215 25% 27%;
+    --muted-foreground: 214 32% 91%;
+
+    --accent: 213 94% 68%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 215 25% 27%;
+    --input: 215 25% 27%;
+    --ring: 213 94% 68%;
+
+    --sidebar-background: 222 23% 11%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 213 94% 68%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 215 25% 27%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 215 25% 27%;
+    --sidebar-ring: 213 94% 68%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
